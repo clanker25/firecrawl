@@ -100,7 +100,7 @@
   "license": "ISC",
   "devDependencies": {
     "@cloudflare/oxlint-config": "^0.2.0",
-    "@types/amqplib": "^0.10.8",
+    "@types/amqplib": "^2.2.1",
     "@types/body-parser": "^1.19.6",
     "@types/cors": "^2.8.19",
     "@types/escape-html": "^1.0.4",
@@ -144,7 +144,7 @@
     "@opentelemetry/sdk-trace-node": "^2.12.2",
     "@opentelemetry/semantic-conventions": "^1.45.0",
     "ai": "7.1.5",
-    "amqplib": "^0.10.9",
+    "amqplib": "^2.4.4",
     "async-mutex": "^0.5.0",
     "axios": "^1.22.0",
     "body-parser": "^1.20.9",
